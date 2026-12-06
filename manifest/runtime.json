@@ -46,32 +46,32 @@
         "android": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-android-arm64-v8a.tar.gz",
-            "sha256": "20d3091912158d6def645220164779a86c1ffde42fc00a85b12393a027361147",
-            "size": 34904152
+            "sha256": "070c79a811740418e240fb1aee68fdea9c716afd8797a9adefd43057ad447331",
+            "size": 34195239
           }
         },
         "linux": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-linux-arm64.tar.gz",
-            "sha256": "6f46f657e76d83a6683e8de361d2762c5f9e6f610627bd0ae41e919f669b25c4",
-            "size": 9751024
+            "sha256": "9f584304c71038b0eb25503ca3e71b82c04ed3c23fc6bbc7f910d37665bc78aa",
+            "size": 9751021
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-linux-x64.tar.gz",
-            "sha256": "547585dadd98e66565645de9326f07fc164367fdcbf918b67ae83fc9a48da611",
-            "size": 9654154
+            "sha256": "35e8fb757a1894dc1e0c53e2291fff2406ca4b33f0f39efce3c0546d5f4f3aa6",
+            "size": 9654148
           }
         },
         "macos": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-macos-arm64.tar.gz",
-            "sha256": "55fa63c56e536e070050c37be334739c5483115f4bf352d3f96a4524caed64fc",
-            "size": 10477108
+            "sha256": "3f5be6204e97a9ce5d642bf328cdbdbce762bf098cf6fa07c6d16eae16cb2eb9",
+            "size": 10477107
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-macos-x64.tar.gz",
-            "sha256": "eab215738b2167b9f86a9763a88b47374c9379301c99c113f321d31b642447b2",
-            "size": 10450614
+            "sha256": "c8374c846c0ed14e808ecd149512ecd6c86472a6e196d645deab89ae8e43e22f",
+            "size": 10450610
           }
         }
       }
