@@ -214,38 +214,38 @@
         "android": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-android-arm64-v8a.tar.gz",
-            "sha256": "048eaf00eecc42651c9659ec0e4e0c2216cd14a2326247e11a283313fffb4cd4",
-            "size": 12120372
+            "sha256": "0a6fae8e25186021c182597c3e47c7f518dde813f44ab42b6f2c07f978855803",
+            "size": 12130681
           }
         },
         "linux": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-linux-arm64.tar.gz",
-            "sha256": "ee0ba28b262f86b950676972ff5d8076485ef43bdfa030e0f75f4e0fab65fc24",
-            "size": 25658909
+            "sha256": "fba8321b38d23722c10312fe6a1f77ef33aefb3a37258d3b978f0459dae11e86",
+            "size": 25660518
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-linux-x64.tar.gz",
-            "sha256": "6b84e591f3d9e187a730b1729e60a303e85804972848872f7bff684be550d9f1",
-            "size": 63567153
+            "sha256": "2e771dc6c989f7005b0e7ab722777c839c56814d6f7bc4ac4f84b7b09dd0c137",
+            "size": 63567063
           }
         },
         "macos": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-macos-arm64.tar.gz",
-            "sha256": "fa9c351be16eedd9175527d50393e04df9988c616ed5c4958ad56baf3c2ed241",
-            "size": 16691766
+            "sha256": "f2c86d937ad2dfcc400378c1aac3c49ae78ee3baae7524b15001ee59bf6c5abe",
+            "size": 16691841
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-macos-x64.tar.gz",
-            "sha256": "728709dec5387aad30a672ce08d591ed645fbc75bb3197ed6d17216752fa4cb4",
-            "size": 17027452
+            "sha256": "6f50141947b949e6dc077e994d1c9b2aa18de396dfcb97f714376cadb9ac0236",
+            "size": 17027404
           }
         },
         "windows": {
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/python-v3.12.4/python-windows-x64.zip",
-            "sha256": "c40d309c4478f63516d0feafeb3a1fd98da674bc11ecd2eb620a080015a07a9f",
+            "sha256": "f4abfc2569cf9bcd1a7546d1a2ecdb6e96e95244727cdad86b3fdab2b64f01dc",
             "size": 41190758
           }
         }
