@@ -169,8 +169,8 @@
         "android": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/java-v21/java-android-arm64-v8a.tar.gz",
-            "sha256": "3b806196534f4ef79f6259050d4f65e74b12b9659ded3312847653e578dab73c",
-            "size": 125236336
+            "sha256": "b8f4a5b220f0017b4f241c6688f95c6f0f423798b7919808096758375ce2ddbb",
+            "size": 125270016
           }
         },
         "linux": {
@@ -188,12 +188,12 @@
         "macos": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/java-v21/java-macos-arm64.tar.gz",
-            "sha256": "2452cb7b4815029ec4e986335e606903d2c558e68ecd07235d91a0c0e1ee049b",
+            "sha256": "00e57b09566f55138536ba1f937edce7fccc5efe786fd0d7f8f06102098a8ad3",
             "size": 48101535
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/java-v21/java-macos-x64.tar.gz",
-            "sha256": "cbf4621d6e017a226dd77fab6ac11f5fc8e607c6d1d2f9f1b8e14ebfd01fc21d",
+            "sha256": "ddb2f8bddefbccafc962ddbb499523c7e7e5809e05b17ffb53233a14d0a00c23",
             "size": 41965641
           }
         },
