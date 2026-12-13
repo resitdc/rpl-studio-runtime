@@ -84,32 +84,32 @@
         "android": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/node-v22.0.0/node-android-arm64-v8a.tar.gz",
-            "sha256": "a6d258cb3257ad4f94bad561536db2bbd0b2ebe9ab0f773cf8e638a813276ca0",
-            "size": 39834315
+            "sha256": "d6f20e1b9195ee734f3f9d611003d043877097d000a3846ff8bbfe08e48dbc97",
+            "size": 39844146
           }
         },
         "linux": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/node-v22.0.0/node-linux-arm64.tar.gz",
-            "sha256": "8802864b5b32744efcd3cf4c12ceccc7bb68fe3899127b2a14ec363063ce8b6e",
-            "size": 43270727
+            "sha256": "593f7bcfc12bbf462a2d23b0e68b52fbb6af9e5343c08a7156a6d6c5756fae1a",
+            "size": 43241389
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/node-v22.0.0/node-linux-x64.tar.gz",
-            "sha256": "86786b572f43f7729ce011f76294b5542cbaa279c75df5ed449b2db460be8f6f",
-            "size": 43641206
+            "sha256": "ec3e970b3ca554581eaaaeec0dbf1e3ffef6c7f58c363eb6e54f0b42a56bcc40",
+            "size": 43644534
           }
         },
         "macos": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/node-v22.0.0/node-macos-arm64.tar.gz",
-            "sha256": "e26aeca414ae0dcbd9ed319e62e4f57c60daa82456dfe869b55ff07c2d288100",
-            "size": 37892985
+            "sha256": "7a37b04e2f82f5bae69339df9e5e5cbbf99b1e8db1f24f656088c5f3a7a6eb3c",
+            "size": 37892860
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/node-v22.0.0/node-macos-x64.tar.gz",
-            "sha256": "5c5e4b1d6b58584871e116568f3225d8b673823631c8f9cfe2db8d6bb1cdb7b1",
-            "size": 39963408
+            "sha256": "e9f6767461e4d09518ffe6aba6b79b08095e3bd20b068ba12593fef93f3a9e38",
+            "size": 39963356
           }
         },
         "windows": {
