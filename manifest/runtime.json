@@ -46,32 +46,32 @@
         "android": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-android-arm64-v8a.tar.gz",
-            "sha256": "47c5dbeb55977f402a6447f92cc1bc71296d19ee84e817510163793b51e1a23e",
-            "size": 34325293
+            "sha256": "edff177a13ceef016144cb305234dea041acba33dde062d177fb7aa85eac916b",
+            "size": 34337270
           }
         },
         "linux": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-linux-arm64.tar.gz",
-            "sha256": "0bf844c326001edd3a5c73f330654795d5c2420b700f36b1dc10f115133a4fe2",
-            "size": 9752811
+            "sha256": "4fda3cf5c05b781fe53d93f8abb41f7c216090944f60a6fe90019d5493a568af",
+            "size": 9752807
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-linux-x64.tar.gz",
-            "sha256": "ec50f394c8b92f71bdc4bec9ddac5d282691be608aa1385ec62254d77fa9b001",
-            "size": 9655920
+            "sha256": "3172dd93196b8ad07e420b470300b3baa70271c1a93ab69e0ffab65eaa0de373",
+            "size": 9655926
           }
         },
         "macos": {
           "arm64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-macos-arm64.tar.gz",
-            "sha256": "cfd9ad416cbb2764012e89b152e7c2d13e9d6bfee24105221fa07b129201a795",
+            "sha256": "39e6c4e6145c1743f52980c29755f307863100cb8b90fa7326e85d0465ff3131",
             "size": 10479971
           },
           "x64": {
             "url": "https://github.com/resitdc/rakoda-runtime/releases/download/php-v8.4.0/php-macos-x64.tar.gz",
-            "sha256": "002e10aa6fec78c5cf9ac14371a37c98fa138e6cb485b5afb2e2897874e8e000",
-            "size": 10455754
+            "sha256": "b98a40276ab40acc5380d8a64a62b2b39924d8e166278e281f8a5cea887bca9a",
+            "size": 10455753
           }
         }
       }
